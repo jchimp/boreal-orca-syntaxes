@@ -1,0 +1,21 @@
+{
+  "name": "boreal-orca-syntaxes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Copies VS Code grammars into the Boreal Syntaxes Orca plugin and checks them.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "sync": "node tools/sync.ts",
+    "check": "node tools/sync.ts --check",
+    "typecheck": "tsc -p .",
+    "validate": "orca plugin validate ."
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
