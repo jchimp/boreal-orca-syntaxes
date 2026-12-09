@@ -1,0 +1,6 @@
+node_modules/
+# Written by `orca plugin types` and `orca plugin dev watch`.
+.orca/
+*.log
+.env
+.DS_Store
